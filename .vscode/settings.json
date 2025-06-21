@@ -1,0 +1,22 @@
+{
+    "mcp": {
+        "inputs": [],
+        "servers": {
+            "playwright": {
+                "command": "npx",
+                "args": [
+                    "@playwright/mcp@latest"
+                ]
+            },
+            "MongoDB": {
+              "command": "npx",
+              "args": [
+                // "--node-options=--experimental-json-modules",
+                "mongodb-mcp-server",
+                "--connectionString",
+                "mongodb://localhost:27017/"
+              ]
+            }
+        }
+    }
+}
